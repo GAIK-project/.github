@@ -24,7 +24,6 @@
 - 📚 **[Documentation](https://gaik-project.github.io/gaik-toolkit/)**: strategy and guidance, use cases, component guides and evaluation results.
 - 🖥️ **[gaik-toolkit-desktop](https://github.com/GAIK-project/gaik-toolkit-desktop)**: experimental desktop app to extract, parse, classify and transcribe local files with your own model key.
 - 🎙️ **[finnish-asr](https://github.com/GAIK-project/finnish-asr)**: Finnish speech-to-text evaluations and a Whisper large-v3 fine-tune for Finnish dialects.
-- 🏁 **[gaik-hackathon](https://github.com/GAIK-project/gaik-hackathon)**: one app, four demos built on the gaik library.
 
 ## Get started
 
