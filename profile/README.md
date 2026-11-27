@@ -12,9 +12,9 @@
 <p align="center">
   <a href="https://gaik-demo.2.rahtiapp.fi/"><img alt="Live demo" src="https://img.shields.io/badge/Live_demo-try_it-8b2287?style=for-the-badge&logo=rocket&logoColor=white"></a>
   <a href="https://gaik-project.github.io/gaik-toolkit/"><img alt="Documentation" src="https://img.shields.io/badge/Docs-read-1a6bbf?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
-  <a href="https://pypi.org/project/gaik/"><img alt="PyPI" src="https://img.shields.io/pypi/v/gaik?style=for-the-badge&logo=pypi&logoColor=white&label=pip%20install%20gaik&color=3775a9"></a>
+  <a href="https://pypi.org/project/gaik/"><img alt="PyPI" src="https://img.shields.io/pypi/v/gaik?style=for-the-badge&logo=pypi&logoColor=white&label=PyPI&color=3775a9"></a>
   <a href="https://discord.gg/sgEFy96vW3"><img alt="Discord" src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="https://gaik.ai/"><img alt="Project website" src="https://img.shields.io/badge/gaik.ai-project-333333?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://gaik.ai/"><img alt="Project website" src="https://img.shields.io/badge/gaik.ai-web-333333?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
 
 ## What we build
